@@ -40,10 +40,6 @@ This project helps educational institutes manage student data and results digita
 4. Run the application:
    java main.Main
 
-### Login Credentials
-- Username: admin
-- Password: 1234
-
 ## Features
 - Admin login screen
 - Add and view students (name, roll number, class)
